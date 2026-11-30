@@ -10,6 +10,7 @@
 
 ## Sommaire
 
+- [Démonstration vidéo](#démonstration-vidéo)
 - [Fonctionnalités](#fonctionnalités)
 - [Architecture](#architecture)
 - [Technologies](#technologies)
@@ -20,6 +21,18 @@
 - [Tests et démonstrations](#tests-et-démonstrations)
 - [Correspondance avec la partie 1 du projet](#correspondance-avec-la-partie-1-du-projet)
 - [Limites et précautions](#limites-et-précautions)
+
+## Démonstration vidéo
+
+Une démonstration de **MaintiDoc** présente le fonctionnement de l'application Streamlit et l'utilisation du RAG agentique multimodal pour interroger un manuel technique de maintenance.
+
+### ▶️ Voir la démonstration
+
+**[Visionner la démonstration de MaintiDoc (MP4)](assets/demo/maintidoc_demo.mp4)**
+
+La vidéo illustre l'utilisation de l'interface, la formulation d'une question en langage naturel, la génération d'une réponse et la consultation des **sources documentaires** et des **outils exécutés**.
+
+> La vidéo est enregistrée dans le dépôt sous `assets/demo/maintidoc_demo.mp4`. La lecture nécessite que ce fichier soit ajouté et poussé sur GitHub avec le README.
 
 ## Fonctionnalités
 
@@ -239,6 +252,9 @@ MaintiDoc/
 ├── main.py                       # Traitement historique PACIFIC et validation SHA-256
 ├── pyproject.toml
 ├── uv.lock
+├── assets/
+│   └── demo/
+│       └── maintidoc_demo.mp4  # Démonstration vidéo Streamlit
 ├── src/
 │   ├── config.py                 # Configuration du document, chemins, modèles, collections
 │   ├── document_manager.py       # Importation, indexation, sélection des PDF

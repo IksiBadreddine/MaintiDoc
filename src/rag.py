@@ -19,7 +19,7 @@ from config import CHROMA_PATH, TEXT_COLLECTION, TEXT_MODEL
 COLLECTION_NAME = TEXT_COLLECTION
 EMBEDDING_MODEL = TEXT_MODEL
 OLLAMA_URL = "http://localhost:11434/api/chat"
-LLM_MODEL = "qwen3:8b"
+LLM_MODEL = "qwen3:8b"  # ou "qwen3:14b"# qwen3:14b-q4_K_M 
 
 
 def load_retriever(top_k=5):
