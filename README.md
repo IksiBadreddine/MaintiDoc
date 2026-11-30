@@ -28,7 +28,7 @@ Une démonstration de **MaintiDoc** présente le fonctionnement de l'application
 
 ### ▶️ Voir la démonstration
 
-**[Visionner la démonstration de MaintiDoc (MP4)](assets/demo/maintidoc_demo.mov)**
+**[Visionner la démonstration de MaintiDoc (MP4)](assets/demo/maintidoc_demo1.mov)**
 
 La vidéo illustre l'utilisation de l'interface, la formulation d'une question en langage naturel, la génération d'une réponse et la consultation des **sources documentaires** et des **outils exécutés**.
 
