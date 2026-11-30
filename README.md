@@ -22,21 +22,15 @@
 - [Correspondance avec la partie 1 du projet](#correspondance-avec-la-partie-1-du-projet)
 - [Limites et précautions](#limites-et-précautions)
 
-## Démonstration vidéo
+## 🎬 Démonstration vidéo
 
-Une courte vidéo présente l'utilisation réelle de l'interface **Streamlit** : sélection du manuel, question en langage naturel, réponse fondée sur les documents et affichage des sources et des outils exécutés.
+Cette vidéo présente le fonctionnement de MaintiDoc :
+l'interface Streamlit, la recherche documentaire,
+la génération de réponses et l'affichage des sources.
 
-### ▶ Regarder la démonstration
+### ▶️ Regarder la démonstration
 
-<!-- Pour intégrer la vidéo directement dans le README GitHub :
-     1. Ouvrir README.md sur GitHub et cliquer sur Modifier (icône crayon).
-     2. Glisser-déposer le fichier MP4/MOV/WEBM JUSTE SOUS CE COMMENTAIRE.
-     3. GitHub insère un lien d'attachment (https://github.com/user-attachments/assets/...).
-     4. Conserver ce lien sur une ligne seule puis enregistrer (Commit changes).
-     Ne pas utiliser ![...](video.mp4), qui traite la vidéo comme une image.
--->
-
-*Vidéo de démonstration à ajouter ici depuis l'éditeur GitHub.*
+[🎥 Voir la démonstration de MaintiDoc](assets/demo/maintidoc_demo1.mov)
 
 ## Fonctionnalités
 
