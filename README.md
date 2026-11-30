@@ -24,15 +24,19 @@
 
 ## Démonstration vidéo
 
-Une démonstration de **MaintiDoc** présente le fonctionnement de l'application Streamlit et l'utilisation du RAG agentique multimodal pour interroger un manuel technique de maintenance.
+Une courte vidéo présente l'utilisation réelle de l'interface **Streamlit** : sélection du manuel, question en langage naturel, réponse fondée sur les documents et affichage des sources et des outils exécutés.
 
-### ▶️ Voir la démonstration
+### ▶ Regarder la démonstration
 
-**[Visionner la démonstration de MaintiDoc (MP4)](assets/demo/maintidoc_demo1.mov)**
+<!-- Pour intégrer la vidéo directement dans le README GitHub :
+     1. Ouvrir README.md sur GitHub et cliquer sur Modifier (icône crayon).
+     2. Glisser-déposer le fichier MP4/MOV/WEBM JUSTE SOUS CE COMMENTAIRE.
+     3. GitHub insère un lien d'attachment (https://github.com/user-attachments/assets/...).
+     4. Conserver ce lien sur une ligne seule puis enregistrer (Commit changes).
+     Ne pas utiliser ![...](video.mp4), qui traite la vidéo comme une image.
+-->
 
-La vidéo illustre l'utilisation de l'interface, la formulation d'une question en langage naturel, la génération d'une réponse et la consultation des **sources documentaires** et des **outils exécutés**.
-
-> La vidéo est enregistrée dans le dépôt sous `assets/demo/maintidoc_demo.mp4`. La lecture nécessite que ce fichier soit ajouté et poussé sur GitHub avec le README.
+*Vidéo de démonstration à ajouter ici depuis l'éditeur GitHub.*
 
 ## Fonctionnalités
 
@@ -252,9 +256,6 @@ MaintiDoc/
 ├── main.py                       # Traitement historique PACIFIC et validation SHA-256
 ├── pyproject.toml
 ├── uv.lock
-├── assets/
-│   └── demo/
-│       └── maintidoc_demo.mp4  # Démonstration vidéo Streamlit
 ├── src/
 │   ├── config.py                 # Configuration du document, chemins, modèles, collections
 │   ├── document_manager.py       # Importation, indexation, sélection des PDF
