@@ -10,7 +10,7 @@
 
 ## Sommaire
 
-- [Démonstration vidéo](#démonstration-vidéo)
+- [Démonstration en images](#démonstration-en-images)
 - [Fonctionnalités](#fonctionnalités)
 - [Architecture](#architecture)
 - [Technologies](#technologies)
@@ -22,15 +22,27 @@
 - [Correspondance avec la partie 1 du projet](#correspondance-avec-la-partie-1-du-projet)
 - [Limites et précautions](#limites-et-précautions)
 
-## 🎬 Démonstration vidéo
+## Démonstration en images
 
-Cette vidéo présente le fonctionnement de MaintiDoc :
-l'interface Streamlit, la recherche documentaire,
-la génération de réponses et l'affichage des sources.
+Ces captures montrent une session de démonstration du prototype **MaintiDoc** dans Streamlit : l'envoi d'une photographie d'un composant du compresseur PACIFIC, la réponse contextualisée et la traçabilité des recherches effectuées par l'agent.
 
-### ▶️ Regarder la démonstration
+### 1. Interface Streamlit et question avec photographie
 
-[🎥 Voir la démonstration de MaintiDoc](assets/demo/maintidoc_demo1.mov)
+![Interface de MaintiDoc avec photographie](assets/demo/interface_streamlit.png)
+
+### 2. Réponse documentaire de l'assistant
+
+L'application distingue les informations issues des textes et tableaux du manuel des observations visuelles à vérifier.
+
+![Exemple de réponse de MaintiDoc](assets/demo/reponse_documentaire.png)
+
+### 3. Sources et outils exécutés
+
+L'interface affiche les pages consultées et les outils réellement appelés pendant la recherche.
+
+![Sources documentaires et traces des outils](assets/demo/sources_outils.png)
+
+> Ces trois vues proviennent d'une même capture de session du prototype. Les performances et les résultats peuvent varier selon les questions et les documents.
 
 ## Fonctionnalités
 
